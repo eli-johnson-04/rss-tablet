@@ -7,7 +7,7 @@
     <atom:link href="https://eli-johnson-04.github.io/rss-tablet/feed.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 27 Nov 2026 17:47:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:34:36 +0000</lastBuildDate>
     <item>
       <title>[ColaJazz] 2027 Adult COLAJazz Camp</title>
       <link>https://www.colajazz.com/events/adult-jazz-camp-2027</link>
@@ -71,6 +71,14 @@
       <guid isPermaLink="false">https://www.artbarsc.com/event/improv-comedy/</guid>
       <enclosure url="https://www.artbarsc.com/wp-content/uploads/AdobeStock_1293354954-1600x953.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[New Brookland Tavern] Susto (solo) w/ special guests Judy Blank &amp; Red McAdam</title>
+      <link>https://www.newbrooklandtavern.com/event-details/susto-solo-w-special-guests-judy-blank-red-mcadam</link>
+      <description>Jan 15, 2027, 7:00 PM&lt;br&gt;&lt;a href="https://www.newbrooklandtavern.com/"&gt;Venue Website&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/place/New+Brookland+Tavern/@33.9983504,-81.0178011,1913m/data=!3m2!1e3!4b1!4m6!3m5!1s0x88f8bb462cc265d9:0x974ae781d0a085fa!8m2!3d33.998346!4d-81.0152262!16zL20vMGN5Y2xo?entry=ttu&amp;g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D"&gt;Google Maps&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://www.newbrooklandtavern.com/event-details/susto-solo-w-special-guests-judy-blank-red-mcadam</guid>
+      <enclosure url="https://static.wixstatic.com/media/331926_d44d2431c45d48b4ab4db51ad9d9ca77~mv2.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 15 Jan 2027 19:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[New Brookland Tavern] Rejectioneers, Homemade Haircuts, Miles McCollum</title>
