@@ -7,7 +7,7 @@
     <atom:link href="https://eli-johnson-04.github.io/rss-tablet/feed.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 20:44:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:19:21 +0000</lastBuildDate>
     <item>
       <title>[ColaJazz] 2027 Adult COLAJazz Camp</title>
       <link>https://www.colajazz.com/events/adult-jazz-camp-2027</link>
@@ -45,8 +45,24 @@
       <link>https://www.colajazz.com/events/2nd-thursday-jazz-dec10</link>
       <description>2026-12-10 5:30 PM&lt;br&gt;&lt;a href="https://www.colajazz.com/events"&gt;Venue Website&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/place/ColaJazz+Foundation/@34.0020403,-81.0165515,239m/data=!3m1!1e3!4m6!3m5!1s0x88f8bb7b1aa15de7:0xf140db18553f8908!8m2!3d34.0021127!4d-81.016152!16s%2Fg%2F11rr28ljw4?entry=ttu&amp;g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D"&gt;Google Maps&lt;/a&gt;</description>
       <guid isPermaLink="false">https://www.colajazz.com/events/2nd-thursday-jazz-dec10</guid>
-      <enclosure url="https://images.squarespace-cdn.com/content/v1/66eaa51262da7450e6327865/1785525996363-WVRA5KX4CG8ZTGAOQYY8/villa+tronco+colajazz+december.png" length="0" type="image/jpeg"/>
+      <enclosure url="https://images.squarespace-cdn.com/content/v1/66eaa51262da7450e6327865/1796152743274-THS5QUINLNN7ZY8KAZMQ/villa+tronco+december+10.png" length="0" type="image/jpeg"/>
       <pubDate>Thu, 10 Dec 2026 17:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ColaJazz] Homes for the Holidays 2026</title>
+      <link>https://www.colajazz.com/events/homes-for-the-holidays-2026</link>
+      <description>2026-12-06 1:00 PM&lt;br&gt;&lt;a href="https://www.colajazz.com/events"&gt;Venue Website&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/place/ColaJazz+Foundation/@34.0020403,-81.0165515,239m/data=!3m1!1e3!4m6!3m5!1s0x88f8bb7b1aa15de7:0xf140db18553f8908!8m2!3d34.0021127!4d-81.016152!16s%2Fg%2F11rr28ljw4?entry=ttu&amp;g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D"&gt;Google Maps&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://www.colajazz.com/events/homes-for-the-holidays-2026</guid>
+      <enclosure url="https://images.squarespace-cdn.com/content/v1/66eaa51262da7450e6327865/1796156524412-UGBOZOO9JKC1T84HA46N/Homes+for+the+Holidays+2026.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 06 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ColaJazz] Jazz in the Park - DEC 4</title>
+      <link>https://www.colajazz.com/events/jazz-in-the-park-dec4</link>
+      <description>2026-12-04 6:00 PM&lt;br&gt;&lt;a href="https://www.colajazz.com/events"&gt;Venue Website&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/place/ColaJazz+Foundation/@34.0020403,-81.0165515,239m/data=!3m1!1e3!4m6!3m5!1s0x88f8bb7b1aa15de7:0xf140db18553f8908!8m2!3d34.0021127!4d-81.016152!16s%2Fg%2F11rr28ljw4?entry=ttu&amp;g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D"&gt;Google Maps&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://www.colajazz.com/events/jazz-in-the-park-dec4</guid>
+      <enclosure url="https://images.squarespace-cdn.com/content/v1/66eaa51262da7450e6327865/1796136340629-KBPCY021XZKKC4ZRE85R/Peanuts-Christmas-Facebook-Event-Cover.png" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Art Bar] Useless Trivia</title>
@@ -70,7 +86,7 @@
       <description>8:00 pm Tuesdays (weekly)&lt;br&gt;&lt;a href="https://www.artbarsc.com/events/"&gt;Venue Website&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/place/Art+Bar/@34.0006994,-81.0400209,1913m/data=!3m2!1e3!4b1!4m6!3m5!1s0x88f8bb2c7a559d3b:0x633d2ae568b7f162!8m2!3d34.000695!4d-81.037446!16s%2Fm%2F0k56sry?entry=ttu&amp;g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D"&gt;Google Maps&lt;/a&gt;</description>
       <guid isPermaLink="false">https://www.artbarsc.com/event/improv-comedy/</guid>
       <enclosure url="https://www.artbarsc.com/wp-content/uploads/AdobeStock_1293354954-1600x953.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 20:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[New Brookland Tavern] Susto (solo) w/ special guests Judy Blank &amp; Red McAdam</title>
