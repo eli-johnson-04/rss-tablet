@@ -7,7 +7,7 @@
     <atom:link href="https://eli-johnson-04.github.io/rss-tablet/feed.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 01:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:04:30 +0000</lastBuildDate>
     <item>
       <title>[ColaJazz] 2027 Adult COLAJazz Camp</title>
       <link>https://www.colajazz.com/events/adult-jazz-camp-2027</link>
@@ -47,14 +47,6 @@
       <guid isPermaLink="false">https://www.colajazz.com/events/ikie-lu-dec18</guid>
       <enclosure url="https://images.squarespace-cdn.com/content/v1/66eaa51262da7450e6327865/1796697052609-9G16JOWCLACZ1SFN21GC/ikie+lu+dec+18.png" length="0" type="image/jpeg"/>
       <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[ColaJazz] 2nd Thursday Jazz DInner Series: Sinatra</title>
-      <link>https://www.colajazz.com/events/2nd-thursday-jazz-dec10</link>
-      <description>2026-12-10 5:30 PM&lt;br&gt;&lt;a href="https://www.colajazz.com/events"&gt;Venue Website&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/place/ColaJazz+Foundation/@34.0020403,-81.0165515,239m/data=!3m1!1e3!4m6!3m5!1s0x88f8bb7b1aa15de7:0xf140db18553f8908!8m2!3d34.0021127!4d-81.016152!16s%2Fg%2F11rr28ljw4?entry=ttu&amp;g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D"&gt;Google Maps&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://www.colajazz.com/events/2nd-thursday-jazz-dec10</guid>
-      <enclosure url="https://images.squarespace-cdn.com/content/v1/66eaa51262da7450e6327865/1796152743274-THS5QUINLNN7ZY8KAZMQ/villa+tronco+december+10.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 17:30:00 +0000</pubDate>
     </item>
     <item>
       <title>[Art Bar] Useless Trivia</title>
